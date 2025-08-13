@@ -25,7 +25,7 @@
 <br>
 <br>
 <br>
-<picture><img align ="left" src = "https://github.com/0xAbdulKhalid/0xAbdulKhalid/raw/main/assets/mdImages/about_me.gif" width = 50px></picture>
+<picture><img align ="left" src = "https://i.pinimg.com/originals/6a/5c/d3/6a5cd3c9182c620a4683881665ff32c5.gif" width = 50px></picture>
 <picture><img align ="right" src = "https://github.com/0xAbdulKhalid/0xAbdulKhalid/raw/main/assets/mdImages/about_me.gif" width = 50px></picture>
 <br><br>
 
