@@ -71,7 +71,7 @@
 <div style="display:grid;">
   <h3>David</h3>
   <div style ="grid-template-columns: 1fr 1fr ; gap:16px ; min-height: 200px;">
-    <picture><img align="left" src= "https://imgur.com/a/PisAkpo" width = 250></picture>
+     <picture><img align="left" src= "fotos/Foto_CV_Samuel .jpg" width = 250></picture>
 
     <div>
       <p>
