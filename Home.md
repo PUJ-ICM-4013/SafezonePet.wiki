@@ -71,7 +71,7 @@
 <div style="display:grid;">
   <h3>David</h3>
   <div style ="grid-template-columns: 1fr 1fr ; gap:16px ; min-height: 200px;">
-<picture><img align="left" src= "blob:https://web.whatsapp.com/bb9c137d-1726-4262-a09e-355d6ba82fd5" width = 200></picture>
+<picture><img align="left" src= https://github.com/NIxved/NIxved/blob/main/WhatsApp%20Image%202025-08-20%20at%2016.26.02.jpeg" width = 200></picture>
     <div>
       <p>
 Mi nombre es David León, Tengo 19 años y estoy estudiando Ingenieria de Sistemas y ciencia de datos. Manejo multiples lenguas como C++, Prolog, RapidMiner, Python, Java,R,MongoDB, Sql, En mi tiempo libre me gusta leer, tocar instrumentos y viajar. Aspiro en un futuro ser gerente de proyectos y analista de datos.</p>
