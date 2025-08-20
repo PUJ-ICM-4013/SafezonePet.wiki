@@ -71,8 +71,7 @@
 <div style="display:grid;">
   <h3>David</h3>
   <div style ="grid-template-columns: 1fr 1fr ; gap:16px ; min-height: 200px;">
-<img src="https://cdn.imgchest.com/files/y8xcn5mg654.jpeg"><br><br>
-<picture><img align="left" src= "fotos/Foto_CV_Samuel .jpg" width = 250></picture>
+<picture><img align="left" src= "https://cdn.imgchest.com/files/y8xcn5mg654.jpeg" width = 250></picture>
     <div>
  <p>Mi nombre es David León, Tengo 19 años y estoy estudiando Ingenieria de Sistemas y ciencia de datos. Manejo multiples lenguas como C++, Prolog, RapidMiner, Python, Java,R,MongoDB, Sql, En mi tiempo libre me gusta leer, tocar instrumentos y viajar. Aspiro en un futuro ser gerente de proyectos y analista de datos.</p>
     </div>
