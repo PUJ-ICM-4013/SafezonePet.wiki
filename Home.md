@@ -1,4 +1,4 @@
-[![MasterHead](https://i.pinimg.com/originals/77/ca/a3/77caa32884d735d439ade45ba37feaf2.gif)](https://arjuncvinod.github.io)
+![alt](url)[![MasterHead](https://i.pinimg.com/originals/77/ca/a3/77caa32884d735d439ade45ba37feaf2.gif)](https://arjuncvinod.github.io)
 <h1 align="center"><b>Nosotros somos Safezone</b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 <!--  -->
 <p align="center">
@@ -71,7 +71,7 @@
 <div style="display:grid;">
   <h3>David</h3>
   <div style ="grid-template-columns: 1fr 1fr ; gap:16px ; min-height: 200px;">
-    <picture><img align="left" src= <img width="411" height="279" alt="image" src="https://github.com/user-attachments/assets/8798fe8e-7f05-48da-8992-7ff22d7ea581" />" width = 250></picture>
+
     <div>
       <p>
 Mi nombre es David León, Tengo 19 años y estoy estudiando Ingenieria de Sistemas y ciencia de datos. Manejo multiples lenguas como C++, Prolog, RapidMiner, Python, Java,R,MongoDB, Sql, En mi tiempo libre me gusta leer, tocar instrumentos y viajar. Aspiro en un futuro ser gerente de proyectos y analista de datos.</p>
