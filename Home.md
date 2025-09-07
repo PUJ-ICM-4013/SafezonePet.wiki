@@ -1,13 +1,13 @@
-# SafeZonePet  
+# 🐾 SafeZonePet  
 Aplicación de seguridad y rastreo en tiempo real para mascotas.  
 
 ---
 
-## Equipo de trabajo  
+## 👥 Equipo de trabajo  
 
 | Integrante | Foto | Descripción |
 |------------|------|-------------|
-| **Samuel Beltrán** | <img src="fotos/Foto_CV_Samuel. jpg" width="120"> | Estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana. |
+| **Samuel Beltrán** | <img src="fotos/Foto_CV_Samuel.jpg" width="120"> | Estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana. |
 | **Xiomara Herrera** | <img src="fotos/image.png" width="120"> | Ingeniera Industrial y estudiante de Ingeniería de Sistemas, con experiencia en Python y C++. |
 | **Juan Felipe Parrales** | <img src="fotos/Juan Felipe Parrales.jpg" width="120"> | Estudiante de Ingeniería de Sistemas y Ciencia de Datos, con conocimientos en R, Python, SQL y PowerBI. |
 | **Katherine Bravo** | <img src="fotos/Katherine Bravo.jpg" width="120"> | Estudiante de Ingeniería de Sistemas e Ingeniería de Sonido, con experiencia en C++, Java y HTML. |
@@ -16,98 +16,106 @@ Aplicación de seguridad y rastreo en tiempo real para mascotas.
 
 ---
 
-## Problema  
+## ❗ Problema  
 
-La pérdida y el robo de mascotas en áreas urbanas genera consecuencias emocionales y económicas significativas para las familias.  
+La pérdida y el robo de mascotas en áreas urbanas generan consecuencias emocionales y económicas significativas para las familias.  
 
 ---
 
-## Solución  
+## 💡 Solución  
 
 SafeZonePet es una aplicación que combina dispositivos IoT y servicios de geolocalización en tiempo real para permitir a los dueños de mascotas monitorearlas de manera constante y confiable.  
 
 **Funciones principales:**  
-- Rastreo GPS en tiempo real.  
-- Alertas por movimientos inusuales o salida de zonas seguras.  
-- Perfil médico con información veterinaria y de emergencia.  
-- Red comunitaria para reportar mascotas perdidas.  
-- Cámara remota en caso de situaciones sospechosas.  
+- 📍 Rastreo GPS en tiempo real.  
+- 🚨 Alertas por movimientos inusuales o salida de zonas seguras.  
+- 🩺 Perfil médico con información veterinaria y de emergencia.  
+- 🤝 Red comunitaria para reportar mascotas perdidas.  
+- 📷 Cámara remota en caso de situaciones sospechosas.  
 
 ---
 
-## Mockups de la Aplicación  
+## 📱 Mockups de la aplicación  
 
-### Inicio de sesión y registro  
+### 🔐 Inicio de sesión y registro  
 <img src="mockups/login.png" width="250"> <img src="mockups/signup.png" width="250">  
 
-### Perfil de mascota  
+### 🐶 Perfil de mascota  
 <img src="mockups/loading.png" width="250"> <img src="mockups/pet-profile.png" width="250">  
 
-### Mapa y geolocalización  
+### 🗺️ Mapa y geolocalización  
 <img src="mockups/map.png" width="250">  
 
-### Configuración y notificaciones  
+### ⚙️ Configuración y notificaciones  
 <img src="mockups/settings.png" width="250">  
 
-### Grupos y comunidad  
+### 👥 Grupos y comunidad  
 <img src="mockups/groups.png" width="250"> <img src="mockups/lost-found.png" width="250">  
 
-### Conexión con el dispositivo  
+### 📡 Conexión con el dispositivo  
 <img src="mockups/connect-tracker.png" width="250">  
 
 ---
 
-## Segmento de clientes  
+## 🎯 Segmento de clientes  
 
-- Propietarios de perros en entornos urbanos.  
-- Paseadores y cuidadores de mascotas.  
-- Veterinarias y clínicas como aliados estratégicos.  
-
----
-
-## Propuesta de valor  
-
-- Tranquilidad y seguridad para los dueños de mascotas.  
-- Herramienta preventiva frente a robos y extravíos.  
-- Plataforma comunitaria de apoyo entre usuarios.  
+- 🐕 Propietarios de perros en entornos urbanos.  
+- 👩‍🦱 Paseadores y cuidadores de mascotas.  
+- 🏥 Veterinarias y clínicas como aliados estratégicos.  
 
 ---
 
-## Tecnologías  
+## 🏆 Propuesta de valor  
 
-**Lenguajes:** C, C++, Python  
-**Infraestructura:** Firebase (autenticación, base de datos y notificaciones), APIs de geolocalización y dispositivos IoT.  
-
----
-
-## Historias de usuario  
-
-1. Registro y configuración del perfil de la mascota.  
-2. Visualización de la ubicación en tiempo real.  
-3. Definición de zonas seguras con alertas.  
-4. Activación remota de la cámara para evidencia.  
-5. Reporte de mascotas perdidas dentro de la comunidad.  
-6. Compatibilidad con diferentes marcas de collares GPS.  
+- ✅ Tranquilidad y seguridad para los dueños de mascotas.  
+- ✅ Herramienta preventiva frente a robos y extravíos.  
+- ✅ Plataforma comunitaria de apoyo entre usuarios.  
 
 ---
 
-## Mercado y competencia  
+## 🔧 Tecnologías  
 
-- Casos de éxito: Whistle GPS, Tractive, Finding Rover.  
-- Sustitutos: microchips y collares tradicionales.  
-- Diferencial: integración de rastreo, alertas y comunidad en una única aplicación.  
+**Lenguajes:**  
+![C](https://img.shields.io/badge/C%20-%232370ED.svg?style=for-the-badge&logo=c&logoColor=white)  
+![C++](https://img.shields.io/badge/C++%20-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)  
+![Python](https://img.shields.io/badge/Python%20-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)  
 
----
-
-## Modelo de negocio  
-
-- Suscripción mensual o anual.  
-- Publicidad dentro de la aplicación.  
-- Venta del dispositivo GPS (collar o tag).  
-- Capacitaciones para uso profesional.  
+**Infraestructura:**  
+- ☁️ Firebase (autenticación, base de datos y notificaciones).  
+- 📡 IoT: Collares GPS inteligentes.  
+- 🗺️ APIs de mapas y geolocalización.  
 
 ---
 
-## Conclusión  
+## 📖 Historias de usuario  
+
+1. 📝 Registro y configuración del perfil de la mascota.  
+2. 📍 Visualización de la ubicación en tiempo real.  
+3. 🚧 Definición de zonas seguras con alertas.  
+4. 📷 Activación remota de la cámara para evidencia.  
+5. 🔎 Reporte de mascotas perdidas dentro de la comunidad.  
+6. 🔗 Compatibilidad con diferentes marcas de collares GPS.  
+
+---
+
+## 📊 Mercado y competencia  
+
+- 📌 Casos de éxito: Whistle GPS, Tractive, Finding Rover.  
+- 📌 Sustitutos: microchips y collares tradicionales.  
+- 📌 Diferencial: integración de rastreo, alertas y comunidad en una única aplicación.  
+
+---
+
+## 💰 Modelo de negocio  
+
+- 💵 Suscripción mensual o anual.  
+- 📢 Publicidad dentro de la aplicación.  
+- 🎯 Venta del dispositivo GPS (collar o tag).  
+- 🎓 Capacitaciones para uso profesional.  
+
+---
+
+## ✅ Conclusión  
 
 SafeZonePet busca ofrecer una solución tecnológica integral que aporte seguridad y confianza a los dueños de mascotas, mediante el uso de geolocalización, IoT y una comunidad activa de apoyo.  
+
