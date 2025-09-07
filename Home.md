@@ -1,115 +1,93 @@
-![alt](url)[![MasterHead](https://i.pinimg.com/originals/77/ca/a3/77caa32884d735d439ade45ba37feaf2.gif)](https://arjuncvinod.github.io)
-<h1 align="center"><b>Nosotros somos Safezone</b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-<!--  -->
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=40&center=true&vCenter=true&width=600&height=100&lines=Safezone;Systems+Engineers;&#127942;">
-</a>
+# 🐾 SafeZonePet  
+**Cuidando lo que más quieres, siempre a tu lado**  
 
+![SafeZonePet](https://i.pinimg.com/originals/77/ca/a3/77caa32884d735d439ade45ba37feaf2.gif)  
 
-<br>
-<br>
-<h1 align="center"><b>Integrantes:</b></h1>
+---
 
-<div style="display:grid;">
-  <h3>Samuel Beltran</h3>
-  <div style ="grid-template-columns: 1fr 1fr ; gap:16px ; min-height: 200px;">
-    <picture><img align="left" src= "fotos/Foto_CV_Samuel .jpg" width = 250></picture>
-    <div>
-      <p>Mi nombre es Samuel Beltran, nací el 30 de Septiembre del 2005 en la ciudad de Bogotá, por el momento solo me encuentro estudiando mi carrera de Ingeniería de Sistemas en la Universidad Javeriana en donde espero prepararme para ejercer de la mejor manera en un futuro.</p>
-    </div>
-  <div>
-</div>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
+## 👥 Nosotros somos **SafeZone**  
 
-<div style="display:grid;">
-  <h3>Xiomara Herrera</h3>
-  <div style ="grid-template-columns: 1fr 1fr ; gap:16px ; min-height: 200px;">
-    <picture><img align="left" src= "fotos/image.png" width = 250></picture>
-    <div>
-      <p>Me llamo Xiomara Herrera, soy Ingeniera Industrial y actualmente curso Ingeniería de Sistemas. Me caracterizo por el trabajo en equipo, la responsabilidad y la persistencia. En el ámbito tecnológico, tengo un sólido manejo de Python y C++, y estoy enfocada en el análisis de datos orientado a la toma de decisiones.</p>
-    </div>
-  <div>
-</div>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
+Equipo de estudiantes apasionados por la tecnología y el bienestar animal.  
 
-<div style="display:grid;">
-  <h3>Juan Felipe Parrales</h3>
-  <div style ="grid-template-columns: 1fr 1fr ; gap:16px ; min-height: 200px;">
-    <picture><img align="left" src= "fotos/Juan Felipe Parrales.jpg" width = 250></picture>
-    <div>
-      <p>Juan Felipe Parrales de 16 años, nacido en Tunja Boyacá , Colombia. Estudiante de Ing de sistemas y Ciencia de datos en la Pontificia universidad Javeriana.
-      Actualmente no desempeño un cargo laboral fuera de la institución, he realizado numerosos proyectos enfocados a mis carreras, quiero progresar y mejorar cada día con mis conocimientos técnicos y sociales. Manejo inglés avanzado y tengo experiencia con herramientas como R,  PowerBI, Python y SQL.
-      En mi tiempo libre disfruto de la naturaleza(flora y fauna), Voy al gimnasio para estar saludable y me encanta jugar videojuegos más que todo relacionados al RPG y estilo de fightning games.</p>
-    </div>
-  <div>
-</div>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
+| Integrante | Foto | Descripción |
+|------------|------|-------------|
+| **Samuel Beltrán** | <img src="fotos/Foto_CV_Samuel.jpg" width="120"> | Estudiante de Ingeniería de Sistemas en la Javeriana. Motivado por aprender y aplicar tecnología en proyectos con impacto real. |
+| **Xiomara Herrera** | <img src="fotos/image.png" width="120"> | Ingeniera Industrial e Ingeniería de Sistemas. Experta en Python y C++, enfocada en análisis de datos y toma de decisiones. |
+| **Juan Felipe Parrales** | <img src="fotos/Juan Felipe Parrales.jpg" width="120"> | Estudiante de Sistemas y Ciencia de Datos. Experiencia en R, Python, SQL y PowerBI. Apasionado por la naturaleza y los videojuegos. |
+| **Katherine Bravo** | <img src="fotos/Katherine Bravo.jpg" width="120"> | Estudiante de Ingeniería de Sistemas e Ingeniería de Sonido. Experiencia en C++, Java y HTML. Aspirante a desarrolladora front-end. |
+| **Juan Pablo Espinosa** | <img src="fotos/Juan Pablo Espinosa .jpg" width="120"> | Futuro ingeniero de sistemas, con experiencia en backend, bases de datos y DevOps. Interesado en ciberseguridad e IA. |
+| **David León** | <img src="https://cdn.imgchest.com/files/y8xcn5mg654.jpeg" width="120"> | Estudiante de Sistemas y Ciencia de Datos. Manejo de C++, Prolog, Python, SQL y más. Interesado en gerencia de proyectos y análisis de datos. |
 
-<div style="display:grid;">
-  <h3>Katherine Bravo</h3>
-  <div style ="grid-template-columns: 1fr 1fr ; gap:16px ; min-height: 200px;">
-    <picture><img align="left" src= "fotos/Katherine Bravo.jpg" width = 200></picture>
-    <div>
-      <p>Mi nombre es Katherine Bravo, estoy cursando ingeniera de sistemas e ingeniería de sonido. Soy amante de la musica, el baile y los libros. Me caracterizo por trabajar en equipo, por tener afinidad al diseño, me gusta sacar los proyectos sin importar su dificultad. Tengo experiencia en C++,JAVA,HTML. Estoy aspirando ser desarrolladora front-end e ingeniera de sonido para grabaciones en estudio y edicion de sonido digital.</p>
-    </div>
-  <div>
-</div>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
+---
 
-<div style="display:grid;">
-  <h3>Juan Pablo Espinosa</h3>
-  <div style ="grid-template-columns: 1fr 1fr ; gap:16px ; min-height: 200px;">
-    <picture><img align="left" src= "fotos/Juan Pablo Espinosa .jpg" width = 200></picture>
-    <div>
-      <p>Soy Juan Pablo Espinosa, futuro ing de sistemas, desarrollador backend con Ruby, Python y Java. Devops con docker, nginX. Bases de datos relacionales Postgresql, mysql, Oracle, arangoDB y no relacionales como mongoDB. Soy creyente y apoyo proyectos open source y de que todos merecen tener acceso a recursos de calidad sin tener que pagar.  Me caracterizo por ser persistente con mis proyectos personales y de la universidad. Con afinidad a la ciberseguridad e AI. Pensando en un mejor futuro cada dia.</p>
-    </div>
-  <div>
-</div>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
+## 📌 Problema  
+🔴 La **pérdida y robo de mascotas** en ciudades genera **angustia emocional** y **pérdidas económicas** para las familias.  
 
-<div style="display:grid;">
-  <h3>David</h3>
-  <div style ="grid-template-columns: 1fr 1fr ; gap:16px ; min-height: 200px;">
-<picture><img align="left" src= "https://cdn.imgchest.com/files/y8xcn5mg654.jpeg" width = 250></picture>
-    <div>
- <p>Mi nombre es David León, Tengo 19 años y estoy estudiando Ingenieria de Sistemas y ciencia de datos. Manejo multiples lenguas como C++, Prolog, RapidMiner, Python, Java,R,MongoDB, Sql, En mi tiempo libre me gusta leer, tocar instrumentos y viajar. Aspiro en un futuro ser gerente de proyectos y analista de datos.</p>
-    </div>
-  <div>
-</div>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
+---
 
+## 💡 Nuestra Solución  
+**SafeZonePet** es una aplicación que combina **IoT + geolocalización en tiempo real** para que nunca pierdas de vista a tu mascota.  
 
-<br>
- <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="25"><b> Skills</b>
-<br>
+✨ **Funcionalidades principales:**  
+- 📍 Rastreo GPS en tiempo real  
+- 🚨 Alertas inteligentes (movimientos extraños, salida de zonas seguras)  
+- 🩺 Perfil médico con información veterinaria y contactos de emergencia  
+- 🤝 Red comunitaria para reportar mascotas perdidas  
+- 📷 Cámara remota para capturar evidencia en caso de robo  
 
-<p align="center">
+---
 
-- *Languages*:
-    
-    ![C](https://img.shields.io/badge/C%20-%232370ED.svg?style=for-the-badge&logo=c&logoColor=white)
-    ![C++](https://img.shields.io/badge/C++%20-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-    ![Python](https://img.shields.io/badge/Python%20-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)
+## 🌍 Segmento de Clientes  
+- 🐶 Dueños de perros en ciudades  
+- 👩‍🦱 Paseadores y cuidadores de mascotas  
+- 🏥 Veterinarias y clínicas asociadas  
 
+---
 
+## 🏆 Propuesta de Valor  
+✔️ Tranquilidad y seguridad para los dueños  
+✔️ Prevención frente a robos o extravíos  
+✔️ Herramienta de apoyo comunitario  
 
-<br>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+---
 
-<div align='center'>
+## 🔧 Tecnologías  
 
-## <b>SafezonePet</b>
-<br>
-<h1><b>¿Que es SafeZonePet?</b></h1>
-<br>
-<p>
-  SafeZonePet es una aplicación que te ayuda a que puedas cuidar todo el tiempo a tu mascota sabiendo la ubicación en tiempo real. Asi nunca podrias perderla de vista, incluso si estas en otra ubicacion diferente.
-</p>
+**Lenguajes:**  
+![C](https://img.shields.io/badge/C%20-%232370ED.svg?style=for-the-badge&logo=c&logoColor=white)  
+![C++](https://img.shields.io/badge/C++%20-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)  
+![Python](https://img.shields.io/badge/Python%20-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)  
 
+**Infraestructura:**  
+- ☁️ Firebase (login, BBDD, notificaciones push)  
+- 📡 IoT: Collares GPS inteligentes  
+- 🗺️ APIs de mapas y geolocalización  
 
+---
 
+## 📖 Historias de Usuario  
+1️⃣ Registro y configuración: crear perfil con datos médicos y contactos  
+2️⃣ Rastreo GPS en tiempo real: visualizar ubicación en el mapa  
+3️⃣ Zonas seguras: recibir alertas si la mascota sale del perímetro  
+4️⃣ Cámara de evidencia: activar cámara remota en situaciones sospechosas  
+5️⃣ Reportar mascota perdida: comunidad que ayuda a encontrarla  
+6️⃣ Compatibilidad con múltiples collares GPS  
 
+---
 
-<img src="https://media2.giphy.com/media/v1.Y2lkPTZjMDliOTUyenBnd2V4OHUzbzIwNjd0bmduY2hjcnBsNzBnNXE3ZjI2ZTh1Z2ttYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/hfHQ2v23NW5kTW15PM/giphy-downsized.gif">
-</div>
+## 📊 Mercado y Competencia  
+📌 **Casos de éxito:** Whistle GPS, Tractive, Finding Rover  
+📌 **Sustitutos:** microchips, collares tradicionales  
+📌 **Ventaja diferencial:** integración de GPS, alertas inteligentes y red comunitaria en una sola app  
+
+---
+
+## 💰 Modelo de Negocio  
+💵 Suscripción mensual/anual  
+📢 Publicidad dentro de la app  
+🎯 Venta del dispositivo GPS (tag/collar)  
+🎓 Capacitaciones para uso profesional  
+
+---
+
+✨ Con **SafeZonePet**, nunca estarás lejos de tu mascota.  
