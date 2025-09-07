@@ -10,7 +10,7 @@ Equipo de estudiantes apasionados por la tecnología y el bienestar animal.
 
 | Integrante | Foto | Descripción |
 |------------|------|-------------|
-| **Samuel Beltrán** | <img src="fotos/Foto_CV_Samuel.jpg" width="120"> | Estudiante de Ingeniería de Sistemas en la Javeriana. Motivado por aprender y aplicar tecnología en proyectos con impacto real. |
+| **Samuel Beltrán** | <img src="fotos/Foto_CV_Samuel .jpg" width="120"> | Estudiante de Ingeniería de Sistemas en la Javeriana. Motivado por aprender y aplicar tecnología en proyectos con impacto real. |
 | **Xiomara Herrera** | <img src="fotos/image.png" width="120"> | Ingeniera Industrial e Ingeniería de Sistemas. Experta en Python y C++, enfocada en análisis de datos y toma de decisiones. |
 | **Juan Felipe Parrales** | <img src="fotos/Juan Felipe Parrales.jpg" width="120"> | Estudiante de Sistemas y Ciencia de Datos. Experiencia en R, Python, SQL y PowerBI. Apasionado por la naturaleza y los videojuegos. |
 | **Katherine Bravo** | <img src="fotos/Katherine Bravo.jpg" width="120"> | Estudiante de Ingeniería de Sistemas e Ingeniería de Sonido. Experiencia en C++, Java y HTML. Aspirante a desarrolladora front-end. |
