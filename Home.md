@@ -38,7 +38,7 @@ SafeZonePet es una aplicación que combina dispositivos IoT y servicios de geolo
 ## 📱 Mockups de la aplicación  
 
 ### 🔐 Inicio de sesión y registro  
-<img src="mockups/login.png" width="250"> <img src="mockups/signup.png" width="250">  
+<img src="https://cdn.imgchest.com/files/a5a986092787.png" width="250"> <img src="mockups/signup.png" width="250">  
 
 ### 🐶 Perfil de mascota  
 <img src="mockups/loading.png" width="250"> <img src="mockups/pet-profile.png" width="250">  
