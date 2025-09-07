@@ -1,17 +1,16 @@
 # 🐾 SafeZonePet  
 **Cuidando lo que más quieres, siempre a tu lado**  
 
-![SafeZonePet](https://i.pinimg.com/originals/77/ca/a3/77caa32884d735d439ade45ba37feaf2.gif)  
+![Header](https://i.pinimg.com/originals/77/ca/a3/77caa32884d735d439ade45ba37feaf2.gif)  
 
 ---
 
 ## 👥 Nosotros somos **SafeZone**  
-
 Equipo de estudiantes apasionados por la tecnología y el bienestar animal.  
 
 | Integrante | Foto | Descripción |
 |------------|------|-------------|
-| **Samuel Beltrán** | <img src="fotos/Foto_CV_Samuel .jpg" width="120"> | Estudiante de Ingeniería de Sistemas en la Javeriana. Motivado por aprender y aplicar tecnología en proyectos con impacto real. |
+| **Samuel Beltrán** | <img src="fotos/Foto_CV_Samuel.jpg" width="120"> | Estudiante de Ingeniería de Sistemas en la Javeriana. Motivado por aprender y aplicar tecnología en proyectos con impacto real. |
 | **Xiomara Herrera** | <img src="fotos/image.png" width="120"> | Ingeniera Industrial e Ingeniería de Sistemas. Experta en Python y C++, enfocada en análisis de datos y toma de decisiones. |
 | **Juan Felipe Parrales** | <img src="fotos/Juan Felipe Parrales.jpg" width="120"> | Estudiante de Sistemas y Ciencia de Datos. Experiencia en R, Python, SQL y PowerBI. Apasionado por la naturaleza y los videojuegos. |
 | **Katherine Bravo** | <img src="fotos/Katherine Bravo.jpg" width="120"> | Estudiante de Ingeniería de Sistemas e Ingeniería de Sonido. Experiencia en C++, Java y HTML. Aspirante a desarrolladora front-end. |
@@ -23,10 +22,14 @@ Equipo de estudiantes apasionados por la tecnología y el bienestar animal.
 ## 📌 Problema  
 🔴 La **pérdida y robo de mascotas** en ciudades genera **angustia emocional** y **pérdidas económicas** para las familias.  
 
+![Mascota perdida](https://cdn-icons-png.flaticon.com/512/616/616408.png)  
+
 ---
 
 ## 💡 Nuestra Solución  
-**SafeZonePet** es una aplicación que combina **IoT + geolocalización en tiempo real** para que nunca pierdas de vista a tu mascota.  
+**SafeZonePet** combina **IoT + geolocalización en tiempo real** para que nunca pierdas de vista a tu mascota.  
+
+![GPS Tracking](https://media2.giphy.com/media/hfHQ2v23NW5kTW15PM/giphy.gif)  
 
 ✨ **Funcionalidades principales:**  
 - 📍 Rastreo GPS en tiempo real  
@@ -42,12 +45,16 @@ Equipo de estudiantes apasionados por la tecnología y el bienestar animal.
 - 👩‍🦱 Paseadores y cuidadores de mascotas  
 - 🏥 Veterinarias y clínicas asociadas  
 
+<img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" width="120">  
+
 ---
 
 ## 🏆 Propuesta de Valor  
 ✔️ Tranquilidad y seguridad para los dueños  
 ✔️ Prevención frente a robos o extravíos  
 ✔️ Herramienta de apoyo comunitario  
+
+![Mascota feliz](https://cdn-icons-png.flaticon.com/512/616/616408.png)  
 
 ---
 
@@ -66,6 +73,8 @@ Equipo de estudiantes apasionados por la tecnología y el bienestar animal.
 ---
 
 ## 📖 Historias de Usuario  
+![Historias de usuario](https://cdn-icons-png.flaticon.com/512/3135/3135715.png)  
+
 1️⃣ Registro y configuración: crear perfil con datos médicos y contactos  
 2️⃣ Rastreo GPS en tiempo real: visualizar ubicación en el mapa  
 3️⃣ Zonas seguras: recibir alertas si la mascota sale del perímetro  
@@ -80,6 +89,8 @@ Equipo de estudiantes apasionados por la tecnología y el bienestar animal.
 📌 **Sustitutos:** microchips, collares tradicionales  
 📌 **Ventaja diferencial:** integración de GPS, alertas inteligentes y red comunitaria en una sola app  
 
+<img src="https://cdn-icons-png.flaticon.com/512/929/929430.png" width="120">  
+
 ---
 
 ## 💰 Modelo de Negocio  
@@ -87,6 +98,8 @@ Equipo de estudiantes apasionados por la tecnología y el bienestar animal.
 📢 Publicidad dentro de la app  
 🎯 Venta del dispositivo GPS (tag/collar)  
 🎓 Capacitaciones para uso profesional  
+
+![Modelo de negocio](https://cdn-icons-png.flaticon.com/512/3135/3135789.png)  
 
 ---
 
