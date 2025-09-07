@@ -38,23 +38,25 @@ SafeZonePet es una aplicación que combina dispositivos IoT y servicios de geolo
 ## 📱 Mockups de la aplicación  
 
 ### 🔐 Inicio de sesión y registro  
-<img src="https://cdn.imgchest.com/files/a5a986092787.png" width="250"> <img src="mockups/signup.png" width="250">  
+<img src="https://cdn.imgchest.com/files/a5a986092787.png" width="250"> <img src="https://cdn.imgchest.com/files/1b153c0caa8b.png" width="250">  
 
 ### 🐶 Perfil de mascota  
-<img src="mockups/loading.png" width="250"> <img src="mockups/pet-profile.png" width="250">  
+<img src="https://cdn.imgchest.com/files/fb603aa06d4e.png" width="250"> <img src="https://cdn.imgchest.com/files/4f37b9b40a47.png" width="250">  
 
 ### 🗺️ Mapa y geolocalización  
-<img src="mockups/map.png" width="250">  
+<img src="https://cdn.imgchest.com/files/9a7043720ba1.png" width="250">  
 
 ### ⚙️ Configuración y notificaciones  
-<img src="mockups/settings.png" width="250">  
+<img src="https://cdn.imgchest.com/files/9a7043720ba1.png" width="250">  
 
 ### 👥 Grupos y comunidad  
-<img src="mockups/groups.png" width="250"> <img src="mockups/lost-found.png" width="250">  
+<img src="https://cdn.imgchest.com/files/ce7369fc9571.png" width="250"> <img src="https://cdn.imgchest.com/files/10206cde0c34.png" width="250">  
 
 ### 📡 Conexión con el dispositivo  
-<img src="mockups/connect-tracker.png" width="250">  
+<img src="https://cdn.imgchest.com/files/00f9c496e6e7.png" width="250">  
 
+### 🥹 Caso de perdida
+<img src="https://cdn.imgchest.com/files/46de2b9d551d.png" width="250">
 ---
 
 ## 🎯 Segmento de clientes  
@@ -118,4 +120,3 @@ SafeZonePet es una aplicación que combina dispositivos IoT y servicios de geolo
 ## ✅ Conclusión  
 
 SafeZonePet busca ofrecer una solución tecnológica integral que aporte seguridad y confianza a los dueños de mascotas, mediante el uso de geolocalización, IoT y una comunidad activa de apoyo.  
-
