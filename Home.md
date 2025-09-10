@@ -103,27 +103,46 @@ Este diagrama muestra la estructura de clases principales del sistema:
 ---
 📑 [Descargar Diagrama de clases](https://github.com/PUJ-ICM-4013/SafezonePet/blob/main/Entregables/Propuesta%20del%20proyecto/Diagrama%20de%20clases.pdf)  
 
-# 🎭 Casos de Uso - SafeZonePet 
+# 🎭 Casos de Uso - SafeZonePet  
 
-Los siguientes diagramas representan los principales casos de uso identificados en la aplicación **SafeZonePet**, incluyendo actores, interacciones con sistemas externos y servicios. 
+Los siguientes diagramas representan los principales casos de uso identificados en la aplicación **SafeZonePet**, incluyendo actores, interacciones con sistemas externos y servicios.  
 
---- 
+---
 
-## 👤 Caso de Uso: Reportar Mascota Perdida ![Caso de Uso - Reportar Mascota Perdida](https://cdn.imgchest.com/files/648737cbb0fe.jpg)
+## 👤 Caso de Uso: Reportar Mascota Perdida  
 
---- 
+![Caso de Uso - Reportar Mascota Perdida](https://cdn.imgchest.com/files/648737cbb0fe.jpg)  
 
-## 🐕 Casos de Uso: Dueño de Mascota Incluye registro, rastreo GPS, integración con collares inteligentes y definición de zonas seguras. 
+---
 
---- 
+## 🐕 Casos de Uso: Dueño de Mascota  
 
-## 🌍 Casos de Uso Integrados Interacciones conjuntas entre dueños, comunidad, collares GPS y sistema de notificaciones. 
+Incluye registro, rastreo GPS, integración con collares inteligentes y definición de zonas seguras.  
 
---- 
+---
 
-## 📋 Resumen - 
+## 🌍 Casos de Uso Integrados  
 
-**Dueño de Mascota:** - Registro y configuración de la mascota. - Rastreo GPS en tiempo real. - Integración con collares GPS. - Zonas seguras con alertas. - **Miembro de la Comunidad:** - Reporte de mascotas perdidas o avistamientos. - **Servicios y sistemas externos:** - Collar GPS (proporciona posiciones y eventos). - Servicio de notificaciones push (envío de alertas). ---
+Interacciones conjuntas entre dueños, comunidad, collares GPS y sistema de notificaciones.  
+
+---
+
+## 📋 Resumen  
+
+- **Dueño de Mascota:**  
+  - Registro y configuración de la mascota.  
+  - Rastreo GPS en tiempo real.  
+  - Integración con collares GPS.  
+  - Zonas seguras con alertas.  
+
+- **Miembro de la Comunidad:**  
+  - Reporte de mascotas perdidas o avistamientos.  
+
+- **Servicios y sistemas externos:**  
+  - Collar GPS (proporciona posiciones y eventos).  
+  - Servicio de notificaciones push (envío de alertas).  
+
+📑 [Descargar Casos de uso](https://github.com/PUJ-ICM-4013/SafezonePet/blob/main/Entregables/Propuesta%20del%20proyecto/Casos%20de%20uso.jpeg)
 
 # 📱 Mockups  
 
