@@ -24,35 +24,36 @@ La pérdida y el robo de mascotas en áreas urbanas generan consecuencias emocio
 
 ## 💡 Solución  
 
-SafeZonePet es una aplicación que combina dispositivos IoT y servicios de geolocalización en tiempo real para permitir a los dueños de mascotas monitorearlas de manera constante y confiable.  
+**SafeZonePet** combina dispositivos IoT y servicios de geolocalización en tiempo real para que los dueños de mascotas puedan cuidarlas en todo momento.  
 
 **Funciones principales:**  
 - 📍 Rastreo GPS en tiempo real.  
-- 🚨 Alertas por movimientos inusuales o salida de zonas seguras.  
+- 🚨 Alertas por salida de zonas seguras.  
 - 🩺 Perfil médico con información veterinaria y de emergencia.  
-- 🤝 Red comunitaria para reportar mascotas perdidas.  
+- 🤝 Comunidad para reportar mascotas perdidas.  
+
 ---
 
 ## 🎯 Segmento de clientes  
 
-- 🐕 Propietarios de perros en entornos urbanos.  
+- 🐕 Propietarios de perros en ciudades.  
 - 👩‍🦱 Paseadores y cuidadores de mascotas.  
-- 🏥 Veterinarias y clínicas como aliados estratégicos.  
+- 🏥 Veterinarias y clínicas aliadas.  
 
 ---
 
 ## 🏆 Propuesta de valor  
 
-- ✅ Tranquilidad y seguridad para los dueños de mascotas.  
-- ✅ Herramienta preventiva frente a robos y extravíos.  
-- ✅ Plataforma comunitaria de apoyo entre usuarios.  
+- ✅ Seguridad y tranquilidad para los dueños.  
+- ✅ Prevención frente a robos y extravíos.  
+- ✅ Plataforma comunitaria de apoyo.  
 
 ---
 
 ## 🔧 Tecnologías  
 
 **Infraestructura:**  
-- ☁️ Firebase (autenticación, base de datos y notificaciones).  
+- ☁️ Firebase (autenticación, base de datos, notificaciones).  
 - 📡 IoT: Collares GPS inteligentes.  
 - 🗺️ APIs de mapas y geolocalización.  
 
@@ -60,143 +61,87 @@ SafeZonePet es una aplicación que combina dispositivos IoT y servicios de geolo
 
 ## 📖 Historias de usuario  
 
-1. 📝 Registro y configuración del perfil de la mascota.  
-2. 📍 Visualización de la ubicación en tiempo real.  
-3. 🚧 Definición de zonas seguras con alertas.   
-5. 🔎 Reporte de mascotas perdidas dentro de la comunidad.  
-6. 🔗 Compatibilidad con diferentes marcas de collares GPS.  
+1. 📝 Registrar y configurar la mascota.  
+2. 📍 Visualizar ubicación en tiempo real.  
+3. 🚧 Definir zonas seguras con alertas.  
+4. 🔎 Reportar mascotas perdidas.  
+5. 🔗 Integrar diferentes collares GPS.  
+
+📑 [Descargar Historias de Usuario (PDF)](../Entregables/Propuesta%20del%20proyecto/Historias%20de%20Usuario.pdf)  
 
 ---
 
 ## 📊 Mercado y competencia  
 
-- 📌 Casos de éxito: Whistle GPS, Tractive, Finding Rover.  
-- 📌 Sustitutos: microchips y collares tradicionales.  
-- 📌 Diferencial: integración de rastreo, alertas y comunidad en una única aplicación.  
+- 📌 **Casos de éxito:** Whistle GPS, Tractive, Finding Rover.  
+- 📌 **Sustitutos:** microchips y collares tradicionales.  
+- 📌 **Diferencial:** integración de rastreo, alertas y comunidad en una sola app.  
 
 ---
 
 ## 💰 Modelo de negocio  
 
-- 💵 Suscripción mensual o anual.  
-- 📢 Publicidad dentro de la aplicación.  
-- 🎯 Venta del dispositivo GPS (collar o tag).  
+- 💵 Suscripción mensual/anual.  
+- 📢 Publicidad dentro de la app.  
+- 🎯 Venta del collar GPS.  
 - 🎓 Capacitaciones para uso profesional.  
 
 ---
+
 # 📐 Diagrama de Clases - SafeZonePet  
 
-Este diagrama representa la estructura de clases principales del sistema, incluyendo modelos, servicios y controladores que permiten la gestión del rastreo, notificaciones y seguridad de las mascotas.  
+Este diagrama muestra la estructura de clases principales del sistema:  
+
+![Diagrama de Clases](../Entregables/Propuesta%20del%20proyecto/diagramaclases.png)  
+
+📋 **Resumen de clases**:  
+- *Modelos*: PetModel, LocationModel, EmergencyModel, MediaModel, NotificationModel, ContactModel.  
+- *Servicios*: AuthService, MapService, BLEService, SensorService, NotificationService, ExternalAPIService, MediaService.  
+- *Controladores*: PetTrackingController, EmergencyController.  
+- *Otros*: CrimeZoneModel.  
 
 ---
 
-## 🗂️ Diagrama General  
-
-![Diagrama de Clases](https://cdn.imgchest.com/files/ff4f6c99bc3d.png)  
-
----
-
-## 📋 Descripción de Clases  
-
-### Modelos
-- **PetModel**: Representa la información básica de la mascota (ID, nombre, chip, estado, ubicación).  
-- **LocationModel**: Almacena coordenadas geográficas y datos asociados a ubicaciones.  
-- **EmergencyModel**: Maneja la información en casos de emergencia (tipo, ubicación, contactos).  
-- **MediaModel**: Permite almacenar evidencia multimedia (foto, video, timestamp).  
-- **NotificationModel**: Registra notificaciones enviadas al usuario (mensaje, tipo, fecha).  
-- **ContactModel**: Datos de contacto de emergencia (nombre, teléfono, correo).  
-
-### Servicios
-- **AuthService**: Gestión de inicio de sesión y autenticación de usuarios.  
-- **MapService**: Obtención de ubicación y visualización en el mapa.  
-- **BLEService**: Conexión con dispositivos Bluetooth.  
-- **SensorService**: Gestión de sensores en los collares inteligentes.  
-- **NotificationService**: Envío de notificaciones push a usuarios.  
-- **ExternalAPIService**: Comunicación con APIs externas (mapas, zonas peligrosas).  
-- **MediaService**: Captura y almacenamiento de evidencias multimedia.  
-
-### Controladores
-- **PetTrackingController**: Control del rastreo y estado de las mascotas.  
-- **EmergencyController**: Gestión de emergencias y contactos de ayuda.  
-
-### Otros
-- **CrimeZoneModel**: Representa zonas peligrosas registradas en la aplicación.  
-
----
-
-## 🔎 Relación entre Clases  
-- Los modelos principales (mascotas, ubicación, emergencias) se relacionan con servicios de geolocalización y notificaciones.  
-- Los controladores actúan como intermediarios entre los modelos y servicios para coordinar la lógica de negocio.  
-- Se incluye integración con APIs externas y dispositivos IoT mediante servicios especializados.  
-
----
 # 🎭 Casos de Uso - SafeZonePet  
 
-Los siguientes diagramas representan los principales casos de uso identificados en la aplicación **SafeZonePet**, incluyendo actores, interacciones con sistemas externos y servicios.  
+### 👤 Reportar Mascota Perdida  
+![Caso de Uso 1](../Entregables/Propuesta%20del%20proyecto/casouso1.jpg)  
+
+### 🐕 Dueño de Mascota  
+![Caso de Uso 2](../Entregables/Propuesta%20del%20proyecto/casouso2.jpg)  
+
+### 🌍 Casos de Uso Integrados  
+![Caso de Uso 3](../Entregables/Propuesta%20del%20proyecto/casouso3.jpg)  
 
 ---
 
-## 👤 Caso de Uso: Reportar Mascota Perdida  
+# 📱 Mockups  
 
-![Caso de Uso - Reportar Mascota Perdida](https://cdn.imgchest.com/files/648737cbb0fe.jpg)  
+Puedes ver todos los mockups en **Figma** aquí 👉 [🔗 Ver en Figma](https://www.figma.com/design/mR1IXks0BEw3kMhukc62FI/Desarrollo-Movil--SafeZonePet?node-id=0-1&t=SAi9DdCVA20bcGn1-1)  
 
----
+Ejemplos principales:  
 
-## 🐕 Casos de Uso: Dueño de Mascota  
-
-Incluye registro, rastreo GPS, integración con collares inteligentes y definición de zonas seguras.  
-
-
----
-
-## 🌍 Casos de Uso Integrados  
-
-Interacciones conjuntas entre dueños, comunidad, collares GPS y sistema de notificaciones.    
-
----
-
-## 📋 Resumen  
-
-- **Dueño de Mascota:**  
-  - Registro y configuración de la mascota.  
-  - Rastreo GPS en tiempo real.  
-  - Integración con collares GPS.  
-  - Zonas seguras con alertas.  
-
-- **Miembro de la Comunidad:**  
-  - Reporte de mascotas perdidas o avistamientos.  
-
-- **Servicios y sistemas externos:**  
-  - Collar GPS (proporciona posiciones y eventos).  
-  - Servicio de notificaciones push (envío de alertas).  
-
----
-
-## 📱 Mockups de la aplicación  
-
-### 🔐 Inicio de sesión y registro  
-<img src="https://cdn.imgchest.com/files/a5a986092787.png" width="250"> <img src="https://cdn.imgchest.com/files/1b153c0caa8b.png" width="250">  
+### 🔐 Inicio de sesión / Registro  
+<img src="../Entregables/Propuesta%20del%20proyecto/mockup1.png" width="250"> <img src="../Entregables/Propuesta%20del%20proyecto/mockup2.png" width="250">  
 
 ### 🐶 Perfil de mascota  
-<img src="https://cdn.imgchest.com/files/fb603aa06d4e.png" width="250"> <img src="https://cdn.imgchest.com/files/4f37b9b40a47.png" width="250">  
+<img src="../Entregables/Propuesta%20del%20proyecto/mockup3.png" width="250"> <img src="../Entregables/Propuesta%20del%20proyecto/mockup4.png" width="250">  
 
-### 🗺️ Mapa y geolocalización  
-<img src="https://cdn.imgchest.com/files/9a7043720ba1.png" width="250">  
+### 🗺️ Mapa y ubicación  
+<img src="../Entregables/Propuesta%20del%20proyecto/mockup5.png" width="250">  
 
-### ⚙️ Configuración y notificaciones  
-<img src="https://cdn.imgchest.com/files/9a7043720ba1.png" width="250">  
+### 👥 Comunidad y grupos  
+<img src="../Entregables/Propuesta%20del%20proyecto/mockup7.png" width="250"> <img src="../Entregables/Propuesta%20del%20proyecto/mockup8.png" width="250">  
 
-### 👥 Grupos y comunidad  
-<img src="https://cdn.imgchest.com/files/ce7369fc9571.png" width="250"> <img src="https://cdn.imgchest.com/files/10206cde0c34.png" width="250">  
+---
 
-### 📡 Conexión con el dispositivo  
-<img src="https://cdn.imgchest.com/files/00f9c496e6e7.png" width="250">  
+# 📂 Entregables  
 
-### 🥹 Caso de perdida
-<img src="https://cdn.imgchest.com/files/46de2b9d551d.png" width="250">
+- 📌 [📦 Proyecto completo (ZIP)](https://github.com/PUJ-ICM-4013/SafezonePet/blob/main/Entregables/Propuesta%20del%20proyecto/Proyecto1_ICM.zip)  
+- 📌 [📑 Presentación PDF](https://github.com/PUJ-ICM-4013/SafezonePet/blob/main/Entregables/Propuesta%20del%20proyecto/Sustentaci%C3%B3n%20proyecto%20compumovil_compressed.pdf)  
 
 ---
 
 ## ✅ Conclusión  
 
-SafeZonePet busca ofrecer una solución tecnológica integral que aporte seguridad y confianza a los dueños de mascotas, mediante el uso de geolocalización, IoT y una comunidad activa de apoyo.  
+SafeZonePet ofrece una solución integral que une tecnología, seguridad y comunidad para proteger lo más valioso: **nuestras mascotas 🐶🐾**.  
