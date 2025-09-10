@@ -31,8 +31,6 @@ SafeZonePet es una aplicación que combina dispositivos IoT y servicios de geolo
 - 🚨 Alertas por movimientos inusuales o salida de zonas seguras.  
 - 🩺 Perfil médico con información veterinaria y de emergencia.  
 - 🤝 Red comunitaria para reportar mascotas perdidas.  
-- 📷 Cámara remota en caso de situaciones sospechosas.  
-
 ---
 
 ## 📱 Mockups de la aplicación  
@@ -93,8 +91,7 @@ SafeZonePet es una aplicación que combina dispositivos IoT y servicios de geolo
 
 1. 📝 Registro y configuración del perfil de la mascota.  
 2. 📍 Visualización de la ubicación en tiempo real.  
-3. 🚧 Definición de zonas seguras con alertas.  
-4. 📷 Activación remota de la cámara para evidencia.  
+3. 🚧 Definición de zonas seguras con alertas.   
 5. 🔎 Reporte de mascotas perdidas dentro de la comunidad.  
 6. 🔗 Compatibilidad con diferentes marcas de collares GPS.  
 
