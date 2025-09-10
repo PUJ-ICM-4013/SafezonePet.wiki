@@ -33,30 +33,6 @@ SafeZonePet es una aplicación que combina dispositivos IoT y servicios de geolo
 - 🤝 Red comunitaria para reportar mascotas perdidas.  
 ---
 
-## 📱 Mockups de la aplicación  
-
-### 🔐 Inicio de sesión y registro  
-<img src="https://cdn.imgchest.com/files/a5a986092787.png" width="250"> <img src="https://cdn.imgchest.com/files/1b153c0caa8b.png" width="250">  
-
-### 🐶 Perfil de mascota  
-<img src="https://cdn.imgchest.com/files/fb603aa06d4e.png" width="250"> <img src="https://cdn.imgchest.com/files/4f37b9b40a47.png" width="250">  
-
-### 🗺️ Mapa y geolocalización  
-<img src="https://cdn.imgchest.com/files/9a7043720ba1.png" width="250">  
-
-### ⚙️ Configuración y notificaciones  
-<img src="https://cdn.imgchest.com/files/9a7043720ba1.png" width="250">  
-
-### 👥 Grupos y comunidad  
-<img src="https://cdn.imgchest.com/files/ce7369fc9571.png" width="250"> <img src="https://cdn.imgchest.com/files/10206cde0c34.png" width="250">  
-
-### 📡 Conexión con el dispositivo  
-<img src="https://cdn.imgchest.com/files/00f9c496e6e7.png" width="250">  
-
-### 🥹 Caso de perdida
-<img src="https://cdn.imgchest.com/files/46de2b9d551d.png" width="250">
----
-
 ## 🎯 Segmento de clientes  
 
 - 🐕 Propietarios de perros en entornos urbanos.  
@@ -113,7 +89,76 @@ SafeZonePet es una aplicación que combina dispositivos IoT y servicios de geolo
 - 🎓 Capacitaciones para uso profesional.  
 
 ---
+# 📐 Diagrama de Clases - SafeZonePet  
 
+Este diagrama representa la estructura de clases principales del sistema, incluyendo modelos, servicios y controladores que permiten la gestión del rastreo, notificaciones y seguridad de las mascotas.  
+
+---
+
+## 🗂️ Diagrama General  
+
+![Diagrama de Clases](https://cdn.imgchest.com/files/3a467d83a29a.png)  
+
+---
+
+## 📋 Descripción de Clases  
+
+### Modelos
+- **PetModel**: Representa la información básica de la mascota (ID, nombre, chip, estado, ubicación).  
+- **LocationModel**: Almacena coordenadas geográficas y datos asociados a ubicaciones.  
+- **EmergencyModel**: Maneja la información en casos de emergencia (tipo, ubicación, contactos).  
+- **MediaModel**: Permite almacenar evidencia multimedia (foto, video, timestamp).  
+- **NotificationModel**: Registra notificaciones enviadas al usuario (mensaje, tipo, fecha).  
+- **ContactModel**: Datos de contacto de emergencia (nombre, teléfono, correo).  
+
+### Servicios
+- **AuthService**: Gestión de inicio de sesión y autenticación de usuarios.  
+- **MapService**: Obtención de ubicación y visualización en el mapa.  
+- **BLEService**: Conexión con dispositivos Bluetooth.  
+- **SensorService**: Gestión de sensores en los collares inteligentes.  
+- **NotificationService**: Envío de notificaciones push a usuarios.  
+- **ExternalAPIService**: Comunicación con APIs externas (mapas, zonas peligrosas).  
+- **MediaService**: Captura y almacenamiento de evidencias multimedia.  
+
+### Controladores
+- **PetTrackingController**: Control del rastreo y estado de las mascotas.  
+- **EmergencyController**: Gestión de emergencias y contactos de ayuda.  
+
+### Otros
+- **CrimeZoneModel**: Representa zonas peligrosas registradas en la aplicación.  
+
+---
+
+## 🔎 Relación entre Clases  
+- Los modelos principales (mascotas, ubicación, emergencias) se relacionan con servicios de geolocalización y notificaciones.  
+- Los controladores actúan como intermediarios entre los modelos y servicios para coordinar la lógica de negocio.  
+- Se incluye integración con APIs externas y dispositivos IoT mediante servicios especializados.  
+
+---
+
+## 📱 Mockups de la aplicación  
+
+### 🔐 Inicio de sesión y registro  
+<img src="https://cdn.imgchest.com/files/a5a986092787.png" width="250"> <img src="https://cdn.imgchest.com/files/1b153c0caa8b.png" width="250">  
+
+### 🐶 Perfil de mascota  
+<img src="https://cdn.imgchest.com/files/fb603aa06d4e.png" width="250"> <img src="https://cdn.imgchest.com/files/4f37b9b40a47.png" width="250">  
+
+### 🗺️ Mapa y geolocalización  
+<img src="https://cdn.imgchest.com/files/9a7043720ba1.png" width="250">  
+
+### ⚙️ Configuración y notificaciones  
+<img src="https://cdn.imgchest.com/files/9a7043720ba1.png" width="250">  
+
+### 👥 Grupos y comunidad  
+<img src="https://cdn.imgchest.com/files/ce7369fc9571.png" width="250"> <img src="https://cdn.imgchest.com/files/10206cde0c34.png" width="250">  
+
+### 📡 Conexión con el dispositivo  
+<img src="https://cdn.imgchest.com/files/00f9c496e6e7.png" width="250">  
+
+### 🥹 Caso de perdida
+<img src="https://cdn.imgchest.com/files/46de2b9d551d.png" width="250">
+---
 ## ✅ Conclusión  
 
 SafeZonePet busca ofrecer una solución tecnológica integral que aporte seguridad y confianza a los dueños de mascotas, mediante el uso de geolocalización, IoT y una comunidad activa de apoyo.  
