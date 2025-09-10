@@ -92,7 +92,7 @@ La pérdida y el robo de mascotas en áreas urbanas generan consecuencias emocio
 
 Este diagrama muestra la estructura de clases principales del sistema:  
 
-![Diagrama de Clases](../Entregables/Propuesta%20del%20proyecto/diagramaclases.png)  
+![Diagrama de Clases](https://cdn.imgchest.com/files/ff4f6c99bc3d.png)  
 
 📋 **Resumen de clases**:  
 - *Modelos*: PetModel, LocationModel, EmergencyModel, MediaModel, NotificationModel, ContactModel.  
@@ -101,19 +101,29 @@ Este diagrama muestra la estructura de clases principales del sistema:
 - *Otros*: CrimeZoneModel.  
 
 ---
+📑 [Descargar Diagrama de clases](https://github.com/PUJ-ICM-4013/SafezonePet/blob/main/Entregables/Propuesta%20del%20proyecto/Diagrama%20de%20clases.pdf)  
 
-# 🎭 Casos de Uso - SafeZonePet  
+# 🎭 Casos de Uso - SafeZonePet 
 
-### 👤 Reportar Mascota Perdida  
-![Caso de Uso 1](../Entregables/Propuesta%20del%20proyecto/casouso1.jpg)  
+Los siguientes diagramas representan los principales casos de uso identificados en la aplicación **SafeZonePet**, incluyendo actores, interacciones con sistemas externos y servicios. 
 
-### 🐕 Dueño de Mascota  
-![Caso de Uso 2](../Entregables/Propuesta%20del%20proyecto/casouso2.jpg)  
+--- 
 
-### 🌍 Casos de Uso Integrados  
-![Caso de Uso 3](../Entregables/Propuesta%20del%20proyecto/casouso3.jpg)  
+## 👤 Caso de Uso: Reportar Mascota Perdida ![Caso de Uso - Reportar Mascota Perdida](https://cdn.imgchest.com/files/648737cbb0fe.jpg)
 
----
+--- 
+
+## 🐕 Casos de Uso: Dueño de Mascota Incluye registro, rastreo GPS, integración con collares inteligentes y definición de zonas seguras. 
+
+--- 
+
+## 🌍 Casos de Uso Integrados Interacciones conjuntas entre dueños, comunidad, collares GPS y sistema de notificaciones. 
+
+--- 
+
+## 📋 Resumen - 
+
+**Dueño de Mascota:** - Registro y configuración de la mascota. - Rastreo GPS en tiempo real. - Integración con collares GPS. - Zonas seguras con alertas. - **Miembro de la Comunidad:** - Reporte de mascotas perdidas o avistamientos. - **Servicios y sistemas externos:** - Collar GPS (proporciona posiciones y eventos). - Servicio de notificaciones push (envío de alertas). ---
 
 # 📱 Mockups  
 
