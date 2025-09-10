@@ -67,7 +67,7 @@ La pérdida y el robo de mascotas en áreas urbanas generan consecuencias emocio
 4. 🔎 Reportar mascotas perdidas.  
 5. 🔗 Integrar diferentes collares GPS.  
 
-📑 [Descargar Historias de Usuario (PDF)](../Entregables/Propuesta%20del%20proyecto/Historias%20de%20Usuario.pdf)  
+📑 [Descargar Historias de Usuario (PDF)](https://github.com/PUJ-ICM-4013/SafezonePet/blob/main/Entregables/Propuesta%20del%20proyecto/Historias%20de%20Usuario.pdf)  
 
 ---
 
