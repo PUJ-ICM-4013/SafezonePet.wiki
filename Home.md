@@ -97,7 +97,7 @@ Este diagrama representa la estructura de clases principales del sistema, incluy
 
 ## 🗂️ Diagrama General  
 
-![Diagrama de Clases](https://cdn.imgchest.com/files/3a467d83a29a.png)  
+![Diagrama de Clases](https://cdn.imgchest.com/files/ff4f6c99bc3d.png)  
 
 ---
 
