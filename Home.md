@@ -158,7 +158,9 @@ Este diagrama representa la estructura de clases principales del sistema, incluy
 
 ### 🥹 Caso de perdida
 <img src="https://cdn.imgchest.com/files/46de2b9d551d.png" width="250">
+
 ---
+
 ## ✅ Conclusión  
 
 SafeZonePet busca ofrecer una solución tecnológica integral que aporte seguridad y confianza a los dueños de mascotas, mediante el uso de geolocalización, IoT y una comunidad activa de apoyo.  
