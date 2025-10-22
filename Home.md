@@ -195,6 +195,11 @@ Puedes ver todos los mockups en **Figma** 👉 [🔗 Ver en Figma](https://www.f
 
 ---
 
+## 📂 Entregables  
+
+- 📦 [Proyecto completo (ZIP)](https://github.com/PUJ-ICM-4013/SafezonePet/tree/main/Proyecto)  
+- 📑 [Presentación PDF](https://github.com/PUJ-ICM-4013/SafezonePet/blob/main/Entregables/Propuesta%20del%20proyecto/Presentacion%20proyecto2.pdf)  
+---
 # 📂 Estructura del Proyecto  
 
 ```plaintext
@@ -217,10 +222,5 @@ SafeZonePet/
 ├── settings.gradle
 └── README.md
 
-
-## 📂 Entregables  
-
-- 📦 [Proyecto completo (ZIP)](https://github.com/PUJ-ICM-4013/SafezonePet/tree/main/Proyecto)  
-- 📑 [Presentación PDF](https://github.com/PUJ-ICM-4013/SafezonePet/blob/main/Entregables/Propuesta%20del%20proyecto/Sustentaci%C3%B3n%20proyecto%20compumovil_compressed.pdf)  
 
 ---
