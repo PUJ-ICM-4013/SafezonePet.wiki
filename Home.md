@@ -29,7 +29,7 @@ La pérdida y el robo de mascotas en áreas urbanas generan consecuencias emocio
 **Funciones principales:**  
 - 📍 Rastreo GPS en tiempo real.  
 - 🚨 Alertas por salida de zonas seguras.  
-- 🩺 Perfil médico con información veterinaria y de emergencia.  
+- 🩺 Perfil médico con información veterinaria.  
 - 🤝 Comunidad para reportar mascotas perdidas.  
 
 ---
@@ -73,9 +73,9 @@ La pérdida y el robo de mascotas en áreas urbanas generan consecuencias emocio
 
 ## 📊 Mercado y competencia  
 
-- 📌 **Casos de éxito:** Whistle GPS, Tractive, Finding Rover.  
-- 📌 **Sustitutos:** microchips y collares tradicionales.  
-- 📌 **Diferencial:** integración de rastreo, alertas y comunidad en una sola app.  
+- **Casos de éxito:** Whistle GPS, Tractive, Finding Rover.  
+- **Sustitutos:** microchips y collares tradicionales.  
+- **Diferencial:** integración de rastreo, alertas y comunidad en una sola app.  
 
 ---
 
@@ -90,140 +90,112 @@ La pérdida y el robo de mascotas en áreas urbanas generan consecuencias emocio
 
 # 📐 Diagrama de Clases - SafeZonePet  
 
-Este diagrama muestra la estructura de clases principales del sistema:  
-
 ![Diagrama de Clases](https://cdn.imgchest.com/files/ff4f6c99bc3d.png)  
 
-📋 **Resumen de clases**:  
-- *Modelos*: PetModel, LocationModel, EmergencyModel, MediaModel, NotificationModel, ContactModel.  
-- *Servicios*: AuthService, MapService, BLEService, SensorService, NotificationService, ExternalAPIService, MediaService.  
-- *Controladores*: PetTrackingController, EmergencyController.  
-- *Otros*: CrimeZoneModel.  
+📋 **Resumen de clases:**  
+- *Modelos:* PetModel, LocationModel, EmergencyModel, MediaModel, NotificationModel, ContactModel.  
+- *Servicios:* AuthService, MapService, BLEService, SensorService, NotificationService, ExternalAPIService, MediaService.  
+- *Controladores:* PetTrackingController, EmergencyController.  
+- *Otros:* CrimeZoneModel.  
+
+📑 [Descargar Diagrama de clases (PDF)](https://github.com/PUJ-ICM-4013/SafezonePet/blob/main/Entregables/Propuesta%20del%20proyecto/Diagrama%20de%20clases.pdf)  
 
 ---
-📑 [Descargar Diagrama de clases](https://github.com/PUJ-ICM-4013/SafezonePet/blob/main/Entregables/Propuesta%20del%20proyecto/Diagrama%20de%20clases.pdf)  
 
 # 🎭 Casos de Uso - SafeZonePet  
 
-Los siguientes diagramas representan los principales casos de uso identificados en la aplicación **SafeZonePet**, incluyendo actores, interacciones con sistemas externos y servicios.  
-
----
-
-## 👤 Caso de Uso: Reportar Mascota Perdida  
-
 ![Caso de Uso - Reportar Mascota Perdida](https://cdn.imgchest.com/files/648737cbb0fe.jpg)  
 
----
+**Principales casos de uso:**  
+- Registro y configuración de la mascota.  
+- Rastreo GPS y zonas seguras.  
+- Reporte de mascotas perdidas.  
+- Interacción comunitaria y notificaciones.  
 
-## 🐕 Casos de Uso: Dueño de Mascota  
-
-Incluye registro, rastreo GPS, integración con collares inteligentes y definición de zonas seguras.  
-
----
-
-## 🌍 Casos de Uso Integrados  
-
-Interacciones conjuntas entre dueños, comunidad, collares GPS y sistema de notificaciones.  
+📑 [Descargar Casos de Uso (JPEG)](https://github.com/PUJ-ICM-4013/SafezonePet/blob/main/Entregables/Propuesta%20del%20proyecto/Casos%20de%20uso.jpeg)  
 
 ---
 
-## 📋 Resumen  
+## 📱 Mockups  
 
-- **Dueño de Mascota:**  
-  - Registro y configuración de la mascota.  
-  - Rastreo GPS en tiempo real.  
-  - Integración con collares GPS.  
-  - Zonas seguras con alertas.  
+[Figma - Ver Mockups](https://www.figma.com/design/mR1IXks0BEw3kMhukc62FI/Desarrollo-Movil--SafeZonePet?node-id=0-1&t=SAi9DdCVA20bcGn1-1)  
 
-- **Miembro de la Comunidad:**  
-  - Reporte de mascotas perdidas o avistamientos.  
-
-- **Servicios y sistemas externos:**  
-  - Collar GPS (proporciona posiciones y eventos).  
-  - Servicio de notificaciones push (envío de alertas).  
-
-📑 [Descargar Casos de uso](https://github.com/PUJ-ICM-4013/SafezonePet/blob/main/Entregables/Propuesta%20del%20proyecto/Casos%20de%20uso.jpeg)
-
----
-
-## 📱 Mockups de la aplicación  
-
-Puedes ver todos los mockups en **Figma** aquí 👉 [🔗 Ver en Figma](https://www.figma.com/design/mR1IXks0BEw3kMhukc62FI/Desarrollo-Movil--SafeZonePet?node-id=0-1&t=SAi9DdCVA20bcGn1-1)  
-
-### 🔐 Inicio de sesión y registro  
+### Ejemplos  
 <img src="https://cdn.imgchest.com/files/a5a986092787.png" width="250"> <img src="https://cdn.imgchest.com/files/1b153c0caa8b.png" width="250">  
-
-### 🐶 Perfil de mascota  
-<img src="https://cdn.imgchest.com/files/fb603aa06d4e.png" width="250"> <img src="https://cdn.imgchest.com/files/4f37b9b40a47.png" width="250">  
-
-### 🗺️ Mapa y geolocalización  
-<img src="https://cdn.imgchest.com/files/9a7043720ba1.png" width="250">  
-
-### ⚙️ Configuración y notificaciones  
-<img src="https://cdn.imgchest.com/files/9a7043720ba1.png" width="250">  
-
-### 👥 Grupos y comunidad  
-<img src="https://cdn.imgchest.com/files/ce7369fc9571.png" width="250"> <img src="https://cdn.imgchest.com/files/10206cde0c34.png" width="250">  
-
-### 📡 Conexión con el dispositivo  
-<img src="https://cdn.imgchest.com/files/00f9c496e6e7.png" width="250">  
-
-### 🥹 Caso de perdida  
-<img src="https://cdn.imgchest.com/files/46de2b9d551d.png" width="250">  
+<img src="https://cdn.imgchest.com/files/fb603aa06d4e.png" width="250"> <img src="https://cdn.imgchest.com/files/9a7043720ba1.png" width="250">  
 
 ---
 
-# ⚙️ Entrega 2 – Implementación Base en Android Studio
+# 🚀 Segunda Entrega – Implementación Técnica  
 
-En esta fase se desarrolló la **estructura funcional inicial** de la aplicación en **Android Studio**, usando **Kotlin** y **Material Design Components**.  
-
-### 📂 Estructura del proyecto
-
-SafeZonePet/
-├── app/
-│ ├── src/
-│ │ └── main/
-│ │ ├── java/com/example/safezonepet/
-│ │ │ ├── MainActivity.kt
-│ │ │ ├── LoginActivity.kt
-│ │ │ ├── MapaActivity.kt
-│ │ │ ├── PerfilMascotaActivity.kt
-│ │ │ └── ReporteEmergenciaActivity.kt
-│ │ └── res/
-│ │ ├── layout/
-│ │ │ ├── activity_main.xml
-│ │ │ ├── activity_login.xml
-│ │ │ ├── activity_mapa.xml
-│ │ │ ├── activity_perfil_mascota.xml
-│ │ │ └── activity_reporte_emergencia.xml
-│ │ └── drawable/
-│ │ └── (íconos e imágenes del diseño)
-└── gradle/
-
-markdown
-Copiar código
-
-### 🧠 Descripción general
-- Se implementaron las pantallas base y la navegación mediante **Intents**.  
-- Se integró **ViewBinding** para el manejo seguro de vistas.  
-- Se configuró la estructura para futuras integraciones con **Firebase** y **Google Maps API**.  
-- Se añadieron estilos globales basados en **Material Design 3 (MD3)**.  
-
-### 🚀 Funcionalidades en desarrollo
-- 🗺️ Integración con Google Maps API.  
-- 🔔 Sistema de notificaciones locales.  
-- 🐾 Registro de mascotas en base de datos local (Room).  
-- 📸 Subida de fotos al perfil de mascota.  
+### 📋 Casos de Uso Implementados  
+- 🔐 **Autenticación:** Login y registro con Firebase Auth (validación, errores, estados de carga).  
+- 👤 **Gestión de Perfiles:** Creación de perfiles con foto y datos médicos.  
+- 📍 **Rastreo GPS:** Ubicación en tiempo real, historial y zonas seguras.  
+- 📢 **Reportes:** Sistema comunitario de mascotas perdidas con fotos y contacto.  
+- 👨‍👩‍👧‍👦 **Grupos Familiares:** Rastreo colaborativo entre miembros.  
 
 ---
 
-# 📂 Entregables  
+### 🏗️ Arquitectura  
+**Capas principales:**  
+- **Data Layer:** Repositorios (AuthRepository, LocationRepository).  
+- **Domain Layer:** Modelos: `Pet`, `PetLocation`, `LocationHistory`.  
+- **Presentation Layer:** ViewModels (AuthViewModel, MapViewModel).  
 
-- 📌 [📦 Proyecto completo (ZIP)](https://github.com/PUJ-ICM-4013/SafezonePet/blob/main/Entregables/Propuesta%20del%20proyecto/Proyecto1_ICM.zip)  
-- 📌 [📑 Presentación PDF](https://github.com/PUJ-ICM-4013/SafezonePet/blob/main/Entregables/Propuesta%20del%20proyecto/Sustentaci%C3%B3n%20proyecto%20compumovil_compressed.pdf)  
+**Tecnologías principales:**  
+- **Firebase Auth & Firestore**  
+- **Google Maps SDK + Geofencing**  
+- **Retrofit + Gson (API Directions)**  
+- **Jetpack Compose + ViewModel + Navigation**  
+
+---
+
+### 🔧 Acceso a Hardware  
+- 📷 **Cámara y galería:** integración con permisos adaptativos y preview.  
+- 📡 **GPS:** uso de `FusedLocationProviderClient` para rastreo continuo.  
+- 🌡️ **Sensores:** luz (modo oscuro automático) y acelerómetro (detección de movimiento).  
+
+---
+
+### 🗺️ Google Maps  
+- Mapa interactivo con estilos claro/oscuro.  
+- Zonas seguras circulares con geofencing.  
+- Rutas con Directions API y visualización de distancia.  
+
+---
+
+### 🎨 Diseño del Sistema  
+- **Paleta:** PetSafeGreen (#009624), Light/Dark Theme.  
+- **Tipografía:** Montserrat (Regular, Medium, Bold).  
+- **Estilo:** Minimalista, Material 3, íconos dinámicos.  
+
+---
+
+### 💻 Stack Tecnológico  
+- **Firebase Suite:** Auth, Firestore, Storage.  
+- **Android Jetpack:** Compose, Navigation, ViewModel, Lifecycle.  
+- **Google Maps SDK y Directions API.**  
+- **Coil:** carga de imágenes asíncrona.  
+
+---
+
+### ✅ Resultados  
+- Pantallas conectadas y funcionales.  
+- Login y registro con Firebase operativo.  
+- Rastreo GPS y zonas seguras activas.  
+- Reportes y perfiles almacenados en Firestore.  
+- Diseño coherente con los mockups iniciales.  
+
+---
+
+## 📂 Entregables  
+
+- 📦 [Proyecto completo (ZIP)](https://github.com/PUJ-ICM-4013/SafezonePet/blob/main/Entregables/Propuesta%20del%20proyecto/Proyecto1_ICM.zip)  
+- 📑 [Presentación PDF](https://github.com/PUJ-ICM-4013/SafezonePet/blob/main/Entregables/Propuesta%20del%20proyecto/Sustentaci%C3%B3n%20proyecto%20compumovil_compressed.pdf)  
 
 ---
 
 ## ✅ Conclusión  
 
-SafeZonePet ofrece una solución integral que une tecnología, seguridad y comunidad para proteger lo más valioso: **nuestras mascotas 🐶🐾**
+**SafeZonePet** ofrece una solución integral que une tecnología, seguridad y comunidad para proteger lo más valioso: **nuestras mascotas 🐶🐾**.  
