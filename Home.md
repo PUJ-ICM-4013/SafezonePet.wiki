@@ -220,7 +220,7 @@ SafeZonePet/
 
 ## 📂 Entregables  
 
-- 📦 [Proyecto completo (ZIP)](https://github.com/PUJ-ICM-4013/SafezonePet/blob/main/Entregables/Propuesta%20del%20proyecto/Proyecto1_ICM.zip)  
+- 📦 [Proyecto completo (ZIP)](https://github.com/PUJ-ICM-4013/SafezonePet/tree/main/Proyecto)  
 - 📑 [Presentación PDF](https://github.com/PUJ-ICM-4013/SafezonePet/blob/main/Entregables/Propuesta%20del%20proyecto/Sustentaci%C3%B3n%20proyecto%20compumovil_compressed.pdf)  
 
 ---
