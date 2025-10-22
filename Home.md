@@ -119,23 +119,35 @@ David León | <img src="https://cdn.imgchest.com/files/y8xcn5mg654.jpeg" width="
 </ul>
 <p>📑 <a href="https://github.com/PUJ-ICM-4013/SafezonePet/blob/main/Entregables/Propuesta%20del%20proyecto/Casos%20de%20uso.jpeg">Descargar Casos de uso</a></p>
 <hr>
-<h2>📱 Mockups de la aplicación</h2>
-<p>Puedes ver todos los mockups en <strong>Figma</strong> aquí 👉 <a href="https://www.figma.com/design/mR1IXks0BEw3kMhukc62FI/Desarrollo-Movil--SafeZonePet?node-id=0-1&amp;t=SAi9DdCVA20bcGn1-1">🔗 Ver en Figma</a></p>
-<h3>🔐 Inicio de sesión y registro</h3>
-<p>&lt;img src="https://cdn.imgchest.com/files/a5a986092787.png" width="250"&gt; &lt;img src="https://cdn.imgchest.com/files/1b153c0caa8b.png" width="250"&gt;</p>
-<h3>🐶 Perfil de mascota</h3>
-<p>&lt;img src="https://cdn.imgchest.com/files/fb603aa06d4e.png" width="250"&gt; &lt;img src="https://cdn.imgchest.com/files/4f37b9b40a47.png" width="250"&gt;</p>
-<h3>🗺️ Mapa y geolocalización</h3>
-&lt;img src="https://cdn.imgchest.com/files/9a7043720ba1.png" width="250"&gt;  
-<h3>⚙️ Configuración y notificaciones</h3>
-&lt;img src="https://cdn.imgchest.com/files/9a7043720ba1.png" width="250"&gt;  
-<h3>👥 Grupos y comunidad</h3>
-<p>&lt;img src="https://cdn.imgchest.com/files/ce7369fc9571.png" width="250"&gt; &lt;img src="https://cdn.imgchest.com/files/10206cde0c34.png" width="250"&gt;</p>
-<h3>📡 Conexión con el dispositivo</h3>
-&lt;img src="https://cdn.imgchest.com/files/00f9c496e6e7.png" width="250"&gt;  
-<h3>🥹 Caso de perdida</h3>
-&lt;img src="https://cdn.imgchest.com/files/46de2b9d551d.png" width="250"&gt;  
-<hr>
+## 📱 Mockups de la aplicación  
+
+
+Puedes ver todos los mockups en **Figma** aquí 👉 [🔗 Ver en Figma](https://www.figma.com/design/mR1IXks0BEw3kMhukc62FI/Desarrollo-Movil--SafeZonePet?node-id=0-1&t=SAi9DdCVA20bcGn1-1)  
+
+
+### 🔐 Inicio de sesión y registro  
+<img src="https://cdn.imgchest.com/files/a5a986092787.png" width="250"> <img src="https://cdn.imgchest.com/files/1b153c0caa8b.png" width="250">  
+
+### 🐶 Perfil de mascota  
+<img src="https://cdn.imgchest.com/files/fb603aa06d4e.png" width="250"> <img src="https://cdn.imgchest.com/files/4f37b9b40a47.png" width="250">  
+
+### 🗺️ Mapa y geolocalización  
+<img src="https://cdn.imgchest.com/files/9a7043720ba1.png" width="250">  
+
+### ⚙️ Configuración y notificaciones  
+<img src="https://cdn.imgchest.com/files/9a7043720ba1.png" width="250">  
+
+### 👥 Grupos y comunidad  
+<img src="https://cdn.imgchest.com/files/ce7369fc9571.png" width="250"> <img src="https://cdn.imgchest.com/files/10206cde0c34.png" width="250">  
+
+### 📡 Conexión con el dispositivo  
+<img src="https://cdn.imgchest.com/files/00f9c496e6e7.png" width="250">  
+
+### 🥹 Caso de perdida  
+<img src="https://cdn.imgchest.com/files/46de2b9d551d.png" width="250">  
+
+---
+
 <h1>📂 Entregables - Primera Entrega</h1>
 <ul>
 <li>📌 <a href="https://github.com/PUJ-ICM-4013/SafezonePet/blob/main/Entregables/Propuesta%20del%20proyecto/Proyecto1_ICM.zip">📦 Proyecto completo (ZIP)</a></li>
